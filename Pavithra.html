@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavi's Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for custom colors and font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#4f46e5', // Indigo 600
+                        'secondary': '#f9fafb', // Gray 50
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth scrolling for internal links */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar styling for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #a5b4fc; /* Indigo 300 */
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #eef2ff; /* Indigo 50 */
+        }
+        /* General styling for content sections */
+        .content-section {
+            padding-top: 5rem; /* Space for fixed header */
+            padding-bottom: 5rem;
+            min-height: 80vh; /* Ensures sections are large enough to be scroll targets */
+        }
+    </style>
+</head>
+<body class="bg-secondary font-sans text-gray-800">
+
+    <!-- Header / Navigation Bar -->
+    <header class="fixed top-0 left-0 w-full bg-white shadow-lg z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo/Name -->
+            <a href="#about" class="text-2xl font-bold text-primary hover:text-indigo-700 transition duration-300">
+                PAVITHRA RAVI
+            </a>
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="nav-link">About Me</a>
+                <a href="#skills" class="nav-link">Skill</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact Me</a>
+            </nav>
+            <!-- Mobile Menu Placeholder (Not implemented for single-file focus, but good practice) -->
+            <button class="md:hidden text-gray-600 hover:text-primary focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- 1. About Me Section (with Image) -->
+        <section id="about" class="content-section pt-28">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-10 border-b-4 border-primary inline-block pb-2">About Me</h1>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start bg-white p-6 sm:p-10 rounded-xl shadow-2xl transition duration-500 hover:shadow-primary/30">
+                
+                <!-- Left Column: Text Content and Button -->
+                <div class="flex flex-col justify-between h-full">
+                    <div>
+                        <p class="text-xl text-gray-700 mb-6 leading-relaxed">
+                            Hello! I am a passionate B.E. Computer Engineering major dedicated to leveraging technology to solve complex problems. My academic focus includes Data Structures and Algorithms, Cloud Computing, and Software Development.
+                        </p>
+                        <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                            I thrive on building scalable, efficient, and user-friendly applications. I have experience with modern stacks like MERN/MEAN and am proficient in languages such as Python, C++, and JavaScript. I am currently seeking opportunities to apply my theoretical knowledge to real-world projects and continue my journey of continuous learning in the tech space.
+                        </p>
+                        <p class="text-lg text-gray-600 leading-relaxed">
+                            My goal is to transition from theory to practice, creating impactful software solutions that make a difference.
+                        </p>
+                    </div>
+
+                    <!-- Download Resume Button -->
+                    <a href="C:\Users\sumes\OneDrive\Desktop\pavi\ai\Pavithra .pdf" download="Pavithra .pdf" class="mt-8 self-start px-8 py-3 bg-primary text-white font-semibold rounded-lg shadow-md hover:bg-indigo-700 transition duration-300 transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-primary/50">
+                        Download Resume (PDF)
+                    </a>
+                </div>
+
+                <!-- Right Column: Image -->
+                <div class="lg:sticky lg:top-28">
+                    <!-- Placeholder image matching the size of the text section on desktop -->
+                    <img 
+                        src="C:\Users\sumes\OneDrive\Desktop\pavi\ai\profile.jpg" 
+                        alt="Professional Photo Placeholder" 
+                        class="w-full h-auto max-h-[600px] object-cover rounded-2xl shadow-xl border-4 border-white transform transition duration-500 hover:scale-[1.01]"
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x600/4f46e5/ffffff?text=Image+Unavailable';"
+                    >
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Skill Section -->
+        <section id="skills" class="content-section bg-white rounded-xl shadow-xl mb-12 p-6 sm:p-10">
+            <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-8 border-b-2 border-primary inline-block pb-1">Technical Skills</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Skill Category 1 -->
+                <div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Programming Languages</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center"><span class="mr-2 text-primary">●</span> Python, Java</li>
+                        <li class="flex items-center"><span class="mr-2 text-primary">●</span> C++, JavaScript, TypeScript</li>
+                    </ul>
+                </div>
+                <!-- Skill Category 2 -->
+                <div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Web & Frontend</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center"><span class="mr-2 text-primary">●</span> React, Next.js</li>
+                        <li class="flex items-center"><span class="mr-2 text-primary">●</span> HTML5, CSS3, Tailwind CSS</li>
+                    </ul>
+                </div>
+                <!-- Skill Category 3 -->
+                <div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Backend & Database</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center"><span class="mr-2 text-primary">●</span> Node.js, Express</li>
+                        <li class="flex items-center"><span class="mr-2 text-primary">●</span> MongoDB, PostgreSQL, SQL</li>
+                    </ul>
+                </div>
+                <!-- Skill Category 4 -->
+                <div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Tools & DevOps</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center"><span class="mr-2 text-primary">●</span> Git, Docker, Kubernetes</li>
+                        <li class="flex items-center"><span class="mr-2 text-primary">●</span> AWS / Google Cloud</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Experience Section -->
+        <section id="experience" class="content-section">
+            <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-8 border-b-2 border-primary inline-block pb-1">Experience & Projects</h2>
+            <div class="space-y-8">
+                <!-- Project Placeholder 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-2">Full Stack E-Commerce Platform</h3>
+                    <p class="text-sm font-medium text-indigo-600 mb-3">Personal Project | Sep 2023 - Jan 2024</p>
+                    <p class="text-gray-700">Developed a responsive e-commerce site using **React and Node.js**, featuring user authentication, product catalog management, and payment gateway integration. Focused on robust state management and RESTful API design.</p>
+                </div>
+                <!-- Project Placeholder 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-2">Internship: Junior Software Analyst</h3>
+                    <p class="text-sm font-medium text-indigo-600 mb-3">Tech Solutions Inc. | May 2024 - Aug 2024</p>
+                    <p class="text-gray-700">Contributed to the optimization of an existing analytics dashboard, reducing data loading times by 40% through efficient **SQL query refinement** and front-end caching strategies. Gained practical experience in agile development workflows.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Contact Me Section -->
+        <section id="contact" class="content-section bg-primary/10 rounded-xl shadow-xl mb-12 p-6 sm:p-10">
+            <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-8 border-b-2 border-primary inline-block pb-1">Contact Me</h2>
+            <p class="text-lg text-gray-700 mb-6">I am currently open to new opportunities and collaborations. Feel free to reach out via email or call me on.</p>
+            
+            <div class="space-y-4">
+                <div class="flex items-center space-x-3">
+                    <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    <span class="text-xl text-gray-800">Pavithra28012005@gmail.com</span>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.814a4 4 0 00-5.656 0l-4 4m13.432-8.432a4 4 0 010 5.656l-1.102 1.101m1.102 1.102a4 4 0 010 5.656l-4 4a4 4 0 11-5.656-5.656l4-4"></path></svg>
+                    <span class="text-xl text-gray-800">9344012075</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-900 text-white py-6 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-sm">
+                &copy; <span id="current-year"></span> [Your Name]. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for dynamic year in footer and smooth scrolling (optional, but nice) -->
+    <script>
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Smooth scroll implementation for all internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
